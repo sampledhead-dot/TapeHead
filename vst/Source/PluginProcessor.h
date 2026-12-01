@@ -10,7 +10,7 @@ namespace ids
 class TapeHeadProcessor : public juce::AudioProcessor
 {
 public:
-    static constexpr const char* kVersion = "1.0.0";   // igual que VERSION en CMakeLists.txt
+    static constexpr const char* kVersion = "1.0.1";   // igual que VERSION en CMakeLists.txt
     TapeHeadProcessor();
     ~TapeHeadProcessor() override = default;
 

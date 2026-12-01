@@ -1,6 +1,6 @@
 # TapeHead — Hoja de proyecto
 
-Familia de apps de **Sampled Head**. **Versión actual:** 1.0.0 (19-11-2026) ·
+Familia de apps de **Sampled Head**. **Versión actual:** 1.0.1 (01-12-2026) ·
 **Repositorio:** https://github.com/sampledhead-dot/TapeHead
 
 ## Descripción
@@ -104,6 +104,7 @@ instrumentos reales**: ajustarlos al oído.
 - Probar antes de entregar: `tests/*.js` + `TapeHeadTests`.
 
 ## Historial
+- **1.0.1** (01-12-2026): en Mac no abría (Ableton: «Este plug-in Audio Unit v2 no se pudo abrir») con macOS 12: el binario pedía macOS 15 porque el mínimo (10.13) se ponía después de `project()`. Ahora va antes y CI comprueba `minos` ≤ 10.13.
 - **1.0.0** (19-11-2026): primera versión. Plugin VST3/AU/Standalone, 24 presets por géneros (punk, hardcore,
   post-punk, indie 80s/90s, lo-fi, grunge, noise) para guitarra, bajo y batería, estética de multipista de casete,
   integrado en Tono-Pad.
